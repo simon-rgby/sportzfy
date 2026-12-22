@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true">
+        <layer-list>
+            <item>
+                <inset
+                    android:insetLeft="2dp"
+                    android:insetRight="2dp"
+                    android:insetTop="1dp"
+                    android:insetBottom="1dp">
+                    <shape android:shape="rectangle">
+                        <solid android:color="#181ccbd4"/>
+                        <corners android:radius="14dp"/>
+                    </shape>
+                </inset>
+            </item>
+            <item android:drawable="@drawable/bg_focus_ring_12"/>
+        </layer-list>
+    </item>
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <inset
+                    android:insetLeft="2dp"
+                    android:insetRight="2dp"
+                    android:insetTop="1dp"
+                    android:insetBottom="1dp">
+                    <shape android:shape="rectangle">
+                        <solid android:color="#181ccbd4"/>
+                        <corners android:radius="14dp"/>
+                    </shape>
+                </inset>
+            </item>
+            <item android:drawable="@drawable/bg_focus_ring_12"/>
+        </layer-list>
+    </item>
+    <item android:state_selected="true">
+        <layer-list>
+            <item>
+                <inset
+                    android:insetLeft="2dp"
+                    android:insetRight="2dp"
+                    android:insetTop="1dp"
+                    android:insetBottom="1dp">
+                    <shape android:shape="rectangle">
+                        <solid android:color="#181ccbd4"/>
+                        <corners android:radius="14dp"/>
+                    </shape>
+                </inset>
+            </item>
+            <item android:drawable="@drawable/bg_focus_ring_12"/>
+        </layer-list>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent"/>
+            <corners android:radius="14dp"/>
+        </shape>
+    </item>
+</selector>
